@@ -1,0 +1,10 @@
+services:
+  inference:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile.inference
+    ports:
+      - "8000:8000"
+    environment:
+      LLM_MOCK_MODE: "true"
+

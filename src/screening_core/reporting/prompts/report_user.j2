@@ -1,0 +1,29 @@
+Generate a candidate-facing screening summary from the structured payload below.
+Do not add facts not present in the payload or approved resources.
+Do not infer diagnosis.
+
+Structured payload:
+{{ payload_json }}
+
+Approved psychoeducation snippets:
+{{ approved_resources_json }}
+
+Required report sections:
+- title
+- screening_notice
+- what_was_measured
+- score_summary
+- symptom_pattern_summary
+- data_quality_limitations
+- suggested_next_steps
+- when_to_seek_help
+- clinician_review_note
+- footer_disclaimer
+
+Style requirements:
+- Plain English.
+- Short paragraphs.
+- No deterministic claims from audio/video.
+- Refer to questionnaire scores separately from multimodal risk estimates.
+- Include crisis/escalation text exactly as provided if any urgent safety flag is present.
+

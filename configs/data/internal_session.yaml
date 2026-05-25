@@ -1,0 +1,5 @@
+data:
+  name: internal_session
+  manifest_path: ${paths.datasets.internal_manifest_csv}
+  canonical_split: false
+

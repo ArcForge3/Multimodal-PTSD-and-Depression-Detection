@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+*.pt
+*.ckpt
+outputs/
+artifacts/
+cache/
+.env
+
+# Local assistant/Codex artifacts, not project source
+AGENTS.md
+.codex/
+.codex*
+codex/
+codex-*/
+*Codex*
+*codex*
+PTSD_Depression_MLE_Implementation_Plan_for_Codex.md

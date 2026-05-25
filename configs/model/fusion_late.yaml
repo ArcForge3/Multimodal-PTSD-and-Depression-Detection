@@ -1,0 +1,6 @@
+model:
+  name: fusion_late
+  branch_dim: 64
+  qc_dim: 8
+  hidden_dim: 64
+

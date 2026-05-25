@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ptsd-depression-screening"
+version = "0.1.0"
+description = "Clinician-supervised multimodal PTSD and depression screening MVP scaffold."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["screening_core*", "training_pipeline*", "inference*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = "-q"
+

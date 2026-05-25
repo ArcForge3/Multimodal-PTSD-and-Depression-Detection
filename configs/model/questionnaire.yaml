@@ -1,0 +1,6 @@
+model:
+  name: questionnaire
+  input_dim: 48
+  hidden_dim: 64
+  dropout: 0.1
+

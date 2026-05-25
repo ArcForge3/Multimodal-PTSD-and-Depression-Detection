@@ -1,0 +1,5 @@
+data:
+  name: cmdc
+  root: ${paths.datasets.cmdc_root}
+  prototype_only: true
+

@@ -1,0 +1,5 @@
+inference:
+  bundle_path: outputs/exported_bundle
+  mock_mode: true
+  demo_payload_path: tests/fixtures/demo_questionnaire.json
+

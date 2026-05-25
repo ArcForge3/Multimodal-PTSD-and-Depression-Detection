@@ -1,0 +1,6 @@
+train:
+  distributed: true
+  backend: gloo
+  gradient_accumulation_steps: 1
+  gradient_clip_norm: 1.0
+

@@ -1,0 +1,9 @@
+train:
+  task: multitask
+  epochs: 1
+  batch_size: 4
+  learning_rate: 0.001
+  distributed: false
+  precision: fp32
+  output_dir: outputs/runs/full_smoke
+

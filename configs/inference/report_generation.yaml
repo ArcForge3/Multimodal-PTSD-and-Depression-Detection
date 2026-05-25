@@ -1,0 +1,5 @@
+report:
+  enabled: true
+  mock_mode: ${oc.env:LLM_MOCK_MODE,true}
+  schema_path: configs/llm/report_schema.yaml
+

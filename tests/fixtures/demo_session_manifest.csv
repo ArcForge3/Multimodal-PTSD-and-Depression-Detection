@@ -1,0 +1,3 @@
+session_id,participant_id,split,site,language,recording_date,video_path,audio_path,questionnaire_json_path,transcript_json_path,openface_features_path,opensmile_features_path,phq9_total,phq8_total,pcl5_total,pclc_total,pc_ptsd5_total,ptsd_binary,depression_binary,depression_severity,ptsd_severity,clinician_label_source,age_group,sex_at_birth,gender,accent_group,medication_status
+demo-session-001,p001,train,site-a,en,2026-05-25,/mock/video.mp4,/mock/audio.wav,tests/fixtures/demo_questionnaire.json,tests/fixtures/demo_transcript.json,,,5,,16,,3,0,0,mild,low,self-report,adult,unknown,unknown,unknown,unknown
+

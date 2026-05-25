@@ -1,0 +1,6 @@
+model:
+  name: video_openface_tcn
+  input_dim: 32
+  embedding_dim: 64
+  encoder: tcn
+

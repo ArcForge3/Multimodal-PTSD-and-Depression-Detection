@@ -1,0 +1,7 @@
+model:
+  name: audio_wav2vec2
+  pretrained_dir: ${paths.pretrained.wav2vec2_model_dir}
+  embedding_dim: 64
+  use_opensmile: true
+  mock_backend: true
+

@@ -1,0 +1,9 @@
+data:
+  name: emotion_pretraining
+  roots:
+    affwild2: ${paths.datasets.affwild2_root}
+    msp_podcast: ${paths.datasets.msp_podcast_root}
+    iemocap: ${paths.datasets.iemocap_root}
+    ravdess: ${paths.datasets.ravdess_root}
+    crema_d: ${paths.datasets.crema_d_root}
+

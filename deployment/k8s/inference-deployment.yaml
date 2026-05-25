@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ptsd-depression-inference
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ptsd-depression-inference
+  template:
+    metadata:
+      labels:
+        app: ptsd-depression-inference
+    spec:
+      containers:
+        - name: inference
+          image: ptsd-depression-inference:local
+          ports:
+            - containerPort: 8000
+          env:
+            - name: LLM_MOCK_MODE
+              value: "true"
+

@@ -1,0 +1,6 @@
+model:
+  name: text_bert
+  pretrained_dir: ${paths.pretrained.bert_model_dir}
+  embedding_dim: 64
+  mock_backend: true
+

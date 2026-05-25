@@ -1,0 +1,31 @@
+type: object
+additionalProperties: false
+required:
+  - title
+  - screening_notice
+  - what_was_measured
+  - score_summary
+  - symptom_pattern_summary
+  - data_quality_limitations
+  - suggested_next_steps
+  - when_to_seek_help
+  - clinician_review_note
+  - footer_disclaimer
+properties:
+  title: {type: string}
+  screening_notice: {type: string}
+  what_was_measured: {type: array, items: {type: string}}
+  score_summary:
+    type: object
+    additionalProperties: false
+    required: [depression, ptsd]
+    properties:
+      depression: {type: string}
+      ptsd: {type: string}
+  symptom_pattern_summary: {type: array, items: {type: string}}
+  data_quality_limitations: {type: array, items: {type: string}}
+  suggested_next_steps: {type: array, items: {type: string}}
+  when_to_seek_help: {type: string}
+  clinician_review_note: {type: string}
+  footer_disclaimer: {type: string}
+

@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: ptsd-depression-inference
+spec:
+  selector:
+    app: ptsd-depression-inference
+  ports:
+    - port: 80
+      targetPort: 8000
+

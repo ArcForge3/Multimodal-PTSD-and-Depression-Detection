@@ -1,0 +1,5 @@
+data:
+  name: ptsd_in_the_wild
+  root: ${paths.datasets.ptsd_wild_root}
+  prototype_only: true
+

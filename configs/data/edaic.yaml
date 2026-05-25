@@ -1,0 +1,6 @@
+data:
+  name: edaic
+  root: ${paths.datasets.edaic_root}
+  canonical_split: true
+  prototype_only: true
+

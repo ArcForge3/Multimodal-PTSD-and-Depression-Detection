@@ -1,0 +1,38 @@
+paths:
+  project_root: ${oc.env:PROJECT_ROOT,/mock/projects/ptsd_depression_screening}
+  output_root: ${oc.env:OUTPUT_ROOT,/mock/outputs/ptsd_depression}
+  artifact_root: ${oc.env:ARTIFACT_ROOT,/mock/artifacts/ptsd_depression}
+  cache_root: ${oc.env:CACHE_ROOT,/mock/cache/ptsd_depression}
+  datasets:
+    internal_sessions_root: ${oc.env:INTERNAL_SESSIONS_ROOT,/mock/data/internal_sessions}
+    internal_manifest_csv: ${oc.env:INTERNAL_MANIFEST_CSV,/mock/data/internal_sessions/manifest.csv}
+    edaic_root: ${oc.env:EDAIC_ROOT,/mock/data/external/E_DAIC}
+    daic_woz_root: ${oc.env:DAIC_WOZ_ROOT,/mock/data/external/DAIC_WOZ}
+    cmdc_root: ${oc.env:CMDC_ROOT,/mock/data/external/CMDC}
+    pdch_root: ${oc.env:PDCH_ROOT,/mock/data/external/PDCH}
+    modma_root: ${oc.env:MODMA_ROOT,/mock/data/external/MODMA}
+    ptsd_wild_root: ${oc.env:PTSD_WILD_ROOT,/mock/data/external/PTSD_IN_THE_WILD}
+    affwild2_root: ${oc.env:AFFWILD2_ROOT,/mock/data/external/AffWild2}
+    msp_podcast_root: ${oc.env:MSP_PODCAST_ROOT,/mock/data/external/MSP_Podcast}
+    iemocap_root: ${oc.env:IEMOCAP_ROOT,/mock/data/external/IEMOCAP}
+    ravdess_root: ${oc.env:RAVDESS_ROOT,/mock/data/external/RAVDESS}
+    crema_d_root: ${oc.env:CREMA_D_ROOT,/mock/data/external/CREMA_D}
+  pretrained:
+    bert_model_dir: ${oc.env:BERT_MODEL_DIR,/mock/models/bert-base-uncased}
+    clinical_bert_model_dir: ${oc.env:CLINICAL_BERT_MODEL_DIR,/mock/models/clinical-bert}
+    wav2vec2_model_dir: ${oc.env:WAV2VEC2_MODEL_DIR,/mock/models/wav2vec2-base}
+    w2v_or_wavlm_model_dir: ${oc.env:WAVLM_MODEL_DIR,/mock/models/wavlm-base-plus}
+    videomae_model_dir: ${oc.env:VIDEOMAE_MODEL_DIR,/mock/models/videomae-base}
+  tools:
+    ffmpeg_bin: ${oc.env:FFMPEG_BIN,/usr/bin/ffmpeg}
+    openface_feature_extraction_bin: ${oc.env:OPENFACE_BIN,/mock/tools/OpenFace/build/bin/FeatureExtraction}
+    opensmile_bin: ${oc.env:OPENSMILE_BIN,/mock/tools/opensmile/bin/SMILExtract}
+    opensmile_egemaps_config: ${oc.env:OPENSMILE_EGEMAPS_CONFIG,/mock/tools/opensmile/config/egemaps/v02/eGeMAPSv02.conf}
+  exported_models:
+    questionnaire_ckpt: ${oc.env:QUESTIONNAIRE_CKPT,/mock/artifacts/questionnaire/best.ckpt}
+    text_ckpt: ${oc.env:TEXT_CKPT,/mock/artifacts/text/best.ckpt}
+    audio_ckpt: ${oc.env:AUDIO_CKPT,/mock/artifacts/audio/best.ckpt}
+    video_ckpt: ${oc.env:VIDEO_CKPT,/mock/artifacts/video/best.ckpt}
+    fusion_ckpt: ${oc.env:FUSION_CKPT,/mock/artifacts/fusion/best.ckpt}
+    calibration_json: ${oc.env:CALIBRATION_JSON,/mock/artifacts/calibration/calibration.json}
+

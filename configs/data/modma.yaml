@@ -1,0 +1,5 @@
+data:
+  name: modma
+  root: ${paths.datasets.modma_root}
+  prototype_only: true
+

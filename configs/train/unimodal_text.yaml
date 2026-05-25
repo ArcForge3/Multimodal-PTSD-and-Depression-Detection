@@ -1,0 +1,7 @@
+train:
+  task: text
+  epochs: 1
+  batch_size: 4
+  learning_rate: 0.001
+  output_dir: outputs/runs/text_smoke
+

@@ -1,0 +1,9 @@
+defaults:
+  paths: configs/paths.mock.yaml
+project:
+  name: ptsd_depression_screening
+  model_version: 2026-05-25.local-dev
+runtime:
+  mock_mode: true
+  seed: 17
+

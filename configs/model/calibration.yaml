@@ -1,0 +1,5 @@
+calibration:
+  method: temperature
+  initial_temperature: 1.0
+  output_path: ${paths.exported_models.calibration_json}
+

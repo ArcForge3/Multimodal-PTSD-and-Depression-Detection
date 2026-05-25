@@ -1,0 +1,6 @@
+templates:
+  report_system: src/screening_core/reporting/prompts/report_system.j2
+  report_user: src/screening_core/reporting/prompts/report_user.j2
+  report_guardrail_system: src/screening_core/reporting/prompts/report_guardrail_system.j2
+  clinician_summary: src/screening_core/reporting/prompts/clinician_summary.j2
+

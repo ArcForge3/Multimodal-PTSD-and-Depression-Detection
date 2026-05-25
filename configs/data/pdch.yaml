@@ -1,0 +1,5 @@
+data:
+  name: pdch
+  root: ${paths.datasets.pdch_root}
+  prototype_only: true
+
