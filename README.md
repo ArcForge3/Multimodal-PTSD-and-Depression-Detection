@@ -4,6 +4,12 @@ This repository is a production-style MVP scaffold for a clinician-supervised PT
 
 The default implementation uses mocked paths, fixture data, lightweight model code, and a mock report client. Real datasets, pretrained weights, OpenFace, openSMILE, OpenAI calls, and exported checkpoints are configured through environment variables and are never hardcoded.
 
+## Work In Progress: Repository Transition
+
+This project was originally hosted under my university GitHub account associated with `sarnobat@usc.edu`. Due to university account access policies, I no longer have access to that account, so I am migrating the project into this repository in chunks.
+
+During this transition, some code, paths, scripts, or documentation may fail or reference incomplete migration state. I am actively working through those issues. This WIP notice will be removed once the project is fully functional in its new home. Apologies for any temporary inconvenience.
+
 ## What Is Included
 
 - Clinical scoring for PHQ-9, PHQ-8, PC-PTSD-5, PCL-5, and PCL-C compatibility.
